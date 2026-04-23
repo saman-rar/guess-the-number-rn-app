@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "guss-the-number",
-    "slug": "guss-the-number",
+    "name": "Guess the number",
+    "slug": "guess-the-number",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
